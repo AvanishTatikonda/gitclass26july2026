@@ -1,3 +1,5 @@
 public class C {
-    //hlo hey
+    public static void main(String[] args) {
+        //ko
+    }
 }
